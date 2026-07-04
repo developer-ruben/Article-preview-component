@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <meta
+      name="description"
+      content="Learn simple tips to enhance your home decor and make any room feel complete with stylish furniture touches."
+    />
+    <meta
+      name="keywords"
+      content="home decor, furniture tips, interior design, room styling, article preview, frontend mentor project"
+    />
+    <meta name="author" content="Ruben de Man" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Article preview component</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <article class="preview-component">
+        <img
+          class="preview-component__image"
+          src="./images/drawers.jpg"
+          alt="Wooden drawers with decorative items on top"
+          loading="lazy"
+        />
+        <div class="preview-component__content">
+          <h2 class="preview-component__title">
+            Shift the overall look and feel by adding these wonderful touches to
+            furniture in your home
+          </h2>
+          <p class="preview-component__text">
+            Ever been in a room and felt like something was missing? Perhaps it
+            felt slightly bare and uninviting. I’ve got some simple tips to help
+            you make any room feel complete.
+          </p>
+          <footer class="preview-component__footer">
+            <img
+              class="preview-component__avatar"
+              src="./images/avatar-michelle.jpg"
+              alt="Portrait of Michelle Appleton"
+            />
+            <div class="preview-component__user">
+              <span class="preview-component__name"> Michelle Appleton</span>
+              <span class="preview-component__date"> 28 Jun 2020</span>
+            </div>
+            <button
+              class="preview-component__share-button"
+              type="button"
+              id="share-button"
+              aria-label="Share article"
+              aria-controls="popup"
+              aria-expanded="false"
+            >
+              <img src="./images/icon-share.svg" alt="Share" />
+            </button>
+          </footer>
+          <div
+            class="popup popup--hidden"
+            id="popup"
+            role="dialog"
+            aria-hidden="true"
+          >
+            <span class="popup__label">Share</span>
+
+            <ul class="popup__list">
+              <li class="popup__item">
+                <a href="#"
+                  ><img
+                    class="popup__icon"
+                    src="./images/icon-facebook.svg"
+                    alt="Visit our Facebook Page"
+                /></a>
+              </li>
+              <li class="popup__item">
+                <a href="#"
+                  ><img
+                    class="popup__icon"
+                    src="./images/icon-twitter.svg"
+                    alt="Visit our Twitter Page"
+                /></a>
+              </li>
+              <li class="popup__item">
+                <a href="#"
+                  ><img
+                    class="popup__icon"
+                    src="./images/icon-pinterest.svg"
+                    alt="Visit our Pinterest Page"
+                /></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="attribution">
+      <p class="attribution__text">
+        Challenge by
+        <a
+          class="attribution__link"
+          href="https://www.frontendmentor.io?ref=challenge"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Frontend Mentor</a
+        >. Coded by
+        <a
+          class="attribution__link"
+          href="https://rubendeman.nl"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Ruben de Man</a
+        >.
+      </p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
